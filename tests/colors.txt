@@ -1,0 +1,11 @@
+Since I love lists, here is a list of colors:
+* blue
+* green
+* red
+* orange
+* yellow
+* violet
+* black
+* white
+
+My favorite color is orange !

@@ -1,0 +1,12 @@
+Here is a list of fruits:
+* apple
+* banana
+* pineapple
+* raspberry
+* orange
+* blueberry
+* pear
+* grape
+
+Which fruit I like the most ?
+I think it's the apple.
